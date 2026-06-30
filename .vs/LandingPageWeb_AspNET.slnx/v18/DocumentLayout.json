@@ -1,7 +1,48 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Project\\LandingPageWeb_AspNET\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\landingpageweb_aspnet.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:landingpageweb_aspnet.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\entity\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:entity\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\entity\\shoe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:entity\\shoe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\entity\\shoevariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:entity\\shoevariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\entity\\usercart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:entity\\usercart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|d:\\project\\landingpageweb_aspnet\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B2C9E77-B01A-E63F-2992-C175C3C0D42E}|LandingPageWeb_AspNET.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +50,134 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Data\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "Data\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T03:10:14.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LandingPageWeb_AspNET.csproj",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\LandingPageWeb_AspNET.csproj",
+              "RelativeDocumentMoniker": "LandingPageWeb_AspNET.csproj",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\LandingPageWeb_AspNET.csproj",
+              "RelativeToolTip": "LandingPageWeb_AspNET.csproj",
+              "ViewState": "AgIAABIAAAAAAAAAAAASwB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-30T02:58:08.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\Brand.cs",
+              "RelativeDocumentMoniker": "Entity\\Brand.cs",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\Brand.cs",
+              "RelativeToolTip": "Entity\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T02:37:52.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shoe.cs",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\Shoe.cs",
+              "RelativeDocumentMoniker": "Entity\\Shoe.cs",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\Shoe.cs",
+              "RelativeToolTip": "Entity\\Shoe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T02:25:29.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserCart.cs",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\UserCart.cs",
+              "RelativeDocumentMoniker": "Entity\\UserCart.cs",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\UserCart.cs",
+              "RelativeToolTip": "Entity\\UserCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T02:18:19.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShoeVariant.cs",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\ShoeVariant.cs",
+              "RelativeDocumentMoniker": "Entity\\ShoeVariant.cs",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\ShoeVariant.cs",
+              "RelativeToolTip": "Entity\\ShoeVariant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T02:17:38.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "Entity\\User.cs",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\Entity\\User.cs",
+              "RelativeToolTip": "Entity\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T02:17:23.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T02:10:05.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T02:48:03.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Project\\LandingPageWeb_AspNET\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\Project\\LandingPageWeb_AspNET\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T02:10:12.431Z"
             }
           ]
         }
